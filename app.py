@@ -1,4 +1,4 @@
-"""app.py - Điểm khởi động game đoán số. Chạy: python app.py"""
+
 
 import tkinter as tk
 import logic
