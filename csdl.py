@@ -1,4 +1,3 @@
-"""csdl.py - Lưu trữ lịch sử và bảng xếp hạng bằng SQLite."""
 
 import sqlite3
 from datetime import datetime
